@@ -1,2 +1,0 @@
-CREATE DATABASE loja_db;
-GO
